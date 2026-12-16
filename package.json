@@ -1,0 +1,69 @@
+{
+  "name": "walnut-gallery-theme",
+  "displayName": "Walnut & Gallery Theme",
+  "description": "Six warm palettes from a walnut gallery: Wine Burgundy, Clockwork, Wedding Wine, Vintage Port, Cerulean Blue and Muted Olive.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "walnut",
+    "gallery",
+    "burgundy",
+    "olive",
+    "cerulean",
+    "vintage",
+    "warm"
+  ],
+  "icon": "assets/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "galleryBanner": {
+    "color": "#3B2419",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/walnut-gallery-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Walnut & Gallery - Wine Burgundy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/walnut-gallery-wine-burgundy-color-theme.json"
+      },
+      {
+        "label": "Walnut & Gallery - Clockwork",
+        "uiTheme": "vs",
+        "path": "./themes/walnut-gallery-clockwork-color-theme.json"
+      },
+      {
+        "label": "Walnut & Gallery - Wedding Wine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/walnut-gallery-wedding-wine-color-theme.json"
+      },
+      {
+        "label": "Walnut & Gallery - Vintage Port",
+        "uiTheme": "vs-dark",
+        "path": "./themes/walnut-gallery-vintage-port-color-theme.json"
+      },
+      {
+        "label": "Walnut & Gallery - Cerulean Blue",
+        "uiTheme": "vs",
+        "path": "./themes/walnut-gallery-cerulean-blue-color-theme.json"
+      },
+      {
+        "label": "Walnut & Gallery - Muted Olive",
+        "uiTheme": "vs",
+        "path": "./themes/walnut-gallery-muted-olive-color-theme.json"
+      }
+    ]
+  }
+}

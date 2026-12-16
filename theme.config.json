@@ -1,0 +1,55 @@
+{
+  "name": "walnut-gallery-theme",
+  "slug": "walnut-gallery",
+  "displayName": "Walnut & Gallery Theme",
+  "description": "Six warm palettes from a walnut gallery.",
+  "workName": "walnut-gallery-demo",
+  "repo": "https://github.com/vaxicy/walnut-gallery-theme",
+  "publisher": "lilinhuang",
+  "version": "1.0.0",
+  "license": "Non-Commercial License",
+  "variantCount": 6,
+  "variants": [
+    {
+      "slug": "wine-burgundy",
+      "label": "Walnut & Gallery - Wine Burgundy",
+      "dark": true
+    },
+    {
+      "slug": "clockwork",
+      "label": "Walnut & Gallery - Clockwork",
+      "dark": false
+    },
+    {
+      "slug": "wedding-wine",
+      "label": "Walnut & Gallery - Wedding Wine",
+      "dark": true
+    },
+    {
+      "slug": "vintage-port",
+      "label": "Walnut & Gallery - Vintage Port",
+      "dark": true
+    },
+    {
+      "slug": "cerulean-blue",
+      "label": "Walnut & Gallery - Cerulean Blue",
+      "dark": false
+    },
+    {
+      "slug": "muted-olive",
+      "label": "Walnut & Gallery - Muted Olive",
+      "dark": false
+    }
+  ],
+  "collision": {
+    "enabled": false,
+    "threshold": 0.04
+  },
+  "logo": {
+    "selected": "06",
+    "candidateDir": "assets/logo-candidates"
+  },
+  "vsix": {
+    "out": "../walnut-gallery-theme-1.0.0.vsix"
+  }
+}
