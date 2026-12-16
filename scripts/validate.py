@@ -50,7 +50,7 @@ if archive.exists():
         for t in m["contributes"]["themes"]:
             assert "extension/" + t["path"].removeprefix("./") in z.namelist()
         assert 'Version="1.0.0"' in z.read("extension.vsixmanifest").decode()
-    print("VSIX manifest, publisher, version and 8 theme entries verified")
+    print("VSIX manifest, publisher, version and", len(VARIANTS), "theme entries verified")
 
 
 
